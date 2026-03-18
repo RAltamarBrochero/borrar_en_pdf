@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f4f4f4;
+}
+
+h1 {
+  color: #333;
+}
+
+#viewer {
+  border: 1px solid #ccc;
+  background: white;
+  margin-top: 20px;
+  padding: 10px;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+}
+
+#tools {
+  margin-top: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  background: #0078d7;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005a9e;
+}

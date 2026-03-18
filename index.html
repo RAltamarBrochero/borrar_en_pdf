@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Escaneo Inteligente</title>
+  <link rel="stylesheet" href="esc.css">
+</head>
+<body>
+  <h1>Escaneo Inteligente</h1>
+  
+  <!-- Selector de archivo -->
+  <input type="file" id="fileInput" accept=".pdf,.doc,.docx">
+  <button onclick="processFile()">Subir y mostrar</button>
+  
+  <!-- Aquí se renderiza el PDF -->
+  <div id="viewer"></div>
+  
+  <!-- Aquí van los botones de funciones -->
+  <div id="tools">
+    <button onclick="applyOCR()">Resaltar texto borroso (OCR)</button>
+    <button onclick="editText()">Agregar fecha</button>
+    <button onclick="downloadPDF()">Descargar PDF</button>
+    <button onclick="printDoc()">Imprimir</button>
+    <p>Usa el mouse para seleccionar un área y borrar/modificar texto.</p>
+  </div>
+  
+  <!-- Librerías externas -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="esc.js"></script>
+</body>
+</html>
